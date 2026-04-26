@@ -1,0 +1,19 @@
+{
+  "soil_data": {
+    "pH": 6.4,
+    "moisture": 42.0,
+    "N": 70,
+    "P": 28,
+    "K": 155,
+    "organic_matter": 2.3
+  },
+  "crop": "Rice",
+  "region": "Dhaka",
+  "aez_zone": "AEZ-11",
+  "season": "Kharif",
+  "soil_texture": "Loam",
+  "irrigation_type": "Surface",
+  "rainfall_mm": 120.0,
+  "temperature_c": 28.5,
+  "humidity": 68.0
+}

@@ -1,0 +1,48 @@
+2025-12-10 01:46:36,250 - INFO - Firebase initialized
+2025-12-10 01:46:50,016 - INFO - Loaded crop model from D:\Android Studio\Agri_GuideAI\AI Models\Crop Recommendation Model\crop_prediction_rf_model.joblib
+2025-12-10 01:46:50,064 - INFO - Loaded crop scaler from D:\Android Studio\Agri_GuideAI\Backend\crop_scaler.joblib
+2025-12-10 01:46:50,080 - INFO - Loaded crop label encoders from D:\Android Studio\Agri_GuideAI\Backend\crop_label_encoders.joblib
+2025-12-10 01:46:50,080 - INFO - Loaded crop feature map
+2025-12-10 01:46:50,250 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-10 01:46:50,250 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-10 01:46:50,250 - INFO -  * Restarting with stat
+2025-12-10 01:46:51,547 - INFO - Firebase initialized
+2025-12-10 01:46:52,389 - INFO - Loaded crop model from D:\Android Studio\Agri_GuideAI\AI Models\Crop Recommendation Model\crop_prediction_rf_model.joblib
+2025-12-10 01:46:52,389 - INFO - Loaded crop scaler from D:\Android Studio\Agri_GuideAI\Backend\crop_scaler.joblib
+2025-12-10 01:46:52,389 - INFO - Loaded crop label encoders from D:\Android Studio\Agri_GuideAI\Backend\crop_label_encoders.joblib
+2025-12-10 01:46:52,389 - INFO - Loaded crop feature map
+2025-12-10 01:46:52,405 - WARNING -  * Debugger is active!
+2025-12-10 01:46:52,405 - INFO -  * Debugger PIN: 870-303-176
+2025-12-10 01:47:08,375 - INFO - Firestore initialized successfully
+2025-12-10 01:47:10,675 - INFO - Model pipeline loaded for app2
+2025-12-10 01:47:10,695 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2025-12-10 01:47:10,695 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-10 01:47:10,697 - INFO -  * Restarting with stat
+2025-12-10 01:47:12,312 - INFO - Firestore initialized successfully
+2025-12-10 01:47:13,874 - INFO - Model pipeline loaded for app2
+2025-12-10 01:47:13,890 - WARNING -  * Debugger is active!
+2025-12-10 01:47:13,890 - INFO -  * Debugger PIN: 870-303-176
+2025-12-10 01:47:44,009 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5002
+2025-12-10 01:47:44,009 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-10 01:47:44,011 - INFO -  * Restarting with stat
+2025-12-10 01:47:49,374 - WARNING -  * Debugger is active!
+2025-12-10 01:47:49,374 - INFO -  * Debugger PIN: 870-303-176
+2025-12-10 02:01:22,530 - INFO - Firebase initialized
+2025-12-10 02:01:23,390 - INFO - Loaded crop model from D:\Android Studio\Agri_GuideAI\AI Models\Crop Recommendation Model\crop_prediction_rf_model.joblib
+2025-12-10 02:01:23,390 - INFO - Loaded crop scaler from D:\Android Studio\Agri_GuideAI\Backend\crop_scaler.joblib
+2025-12-10 02:01:23,390 - INFO - Loaded crop label encoders from D:\Android Studio\Agri_GuideAI\Backend\crop_label_encoders.joblib
+2025-12-10 02:01:23,390 - INFO - Loaded crop feature map
+2025-12-10 02:01:23,405 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-10 02:01:23,405 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-10 02:01:23,405 - INFO -  * Restarting with stat
+2025-12-10 02:01:24,656 - INFO - Firebase initialized
+2025-12-10 02:01:25,468 - INFO - Loaded crop model from D:\Android Studio\Agri_GuideAI\AI Models\Crop Recommendation Model\crop_prediction_rf_model.joblib
+2025-12-10 02:01:25,484 - INFO - Loaded crop scaler from D:\Android Studio\Agri_GuideAI\Backend\crop_scaler.joblib
+2025-12-10 02:01:25,484 - INFO - Loaded crop label encoders from D:\Android Studio\Agri_GuideAI\Backend\crop_label_encoders.joblib
+2025-12-10 02:01:25,484 - INFO - Loaded crop feature map
+2025-12-10 02:01:25,484 - WARNING -  * Debugger is active!
+2025-12-10 02:01:25,484 - INFO -  * Debugger PIN: 870-303-176

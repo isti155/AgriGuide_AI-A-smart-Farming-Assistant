@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "868452368455",
+    "project_id": "agriguide-ai",
+    "storage_bucket": "agriguide-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:868452368455:android:1c2b9774a16c2011cc3162",
+        "android_client_info": {
+          "package_name": "com.example.agri_guideai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy2je480Agt-szbyAydCn7HNbotueqhu4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

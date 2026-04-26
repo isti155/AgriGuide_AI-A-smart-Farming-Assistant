@@ -1,0 +1,180 @@
+2025-12-09 01:06:27,976 - ERROR - Unable to load disease model
+Traceback (most recent call last):
+  File "D:\Android Studio\Agri_GuideAI\Backend\ai_endpoints.py", line 119, in <module>
+    disease_model = tf.keras.models.load_model(DISEASE_MODEL_PATH, compile=False)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 137, in load_model_from_hdf5
+    model = saving_utils.model_from_config(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\saving_utils.py", line 83, in model_from_config
+    return serialization.deserialize_keras_object(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\serialization.py", line 488, in deserialize_keras_object
+    deserialized_obj = cls.from_config(
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\models\model.py", line 660, in from_config
+    return functional_from_config(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\models\functional.py", line 558, in functional_from_config
+    process_layer(layer_data)
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\models\functional.py", line 521, in process_layer
+    layer = saving_utils.model_from_config(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\saving_utils.py", line 83, in model_from_config
+    return serialization.deserialize_keras_object(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\serialization.py", line 472, in deserialize_keras_object
+    (cls, cls_config) = class_and_config_for_serialized_keras_object(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\serialization.py", line 353, in class_and_config_for_serialized_keras_object
+    raise ValueError(
+ValueError: Unknown layer: 'TrueDivide'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.
+2025-12-09 01:06:56,846 - ERROR - Unable to load disease model
+Traceback (most recent call last):
+  File "D:\Android Studio\Agri_GuideAI\Backend\ai_endpoints.py", line 119, in <module>
+    disease_model = tf.keras.models.load_model(DISEASE_MODEL_PATH, compile=False)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 137, in load_model_from_hdf5
+    model = saving_utils.model_from_config(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\saving_utils.py", line 83, in model_from_config
+    return serialization.deserialize_keras_object(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\serialization.py", line 488, in deserialize_keras_object
+    deserialized_obj = cls.from_config(
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\models\model.py", line 660, in from_config
+    return functional_from_config(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\models\functional.py", line 558, in functional_from_config
+    process_layer(layer_data)
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\models\functional.py", line 521, in process_layer
+    layer = saving_utils.model_from_config(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\saving_utils.py", line 83, in model_from_config
+    return serialization.deserialize_keras_object(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\serialization.py", line 472, in deserialize_keras_object
+    (cls, cls_config) = class_and_config_for_serialized_keras_object(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\serialization.py", line 353, in class_and_config_for_serialized_keras_object
+    raise ValueError(
+ValueError: Unknown layer: 'TrueDivide'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.
+2025-12-09 01:06:56,973 - INFO - [2025-12-08T19:06:56.973158] Received request at /api/predict_crop from 127.0.0.1
+2025-12-09 01:06:56,973 - INFO - [2025-12-08T19:06:56.973158] /api/predict_crop incoming: {'aez_zone': 'AEZ-11', 'crop': 'Rice', 'humidity': 68.0, 'irrigation_type': 'Surface', 'rainfall_mm': 120.0, 'region': 'Dhaka', 'season': 'Kharif', 'soil_data': {'K': 155, 'N': 70, 'P': 28, 'moisture': 42.0, 'organic_matter': 2.3, 'pH': 6.4}, 'soil_texture': 'Loam', 'temperature_c': 28.5}
+2025-12-09 01:06:57,016 - ERROR - Model prediction failed
+Traceback (most recent call last):
+  File "D:\Android Studio\Agri_GuideAI\Backend\ai_endpoints.py", line 1164, in predict_crop
+    predicted = crop_model.predict(X_scaled)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sklearn\ensemble\_forest.py", line 1065, in predict
+    X = self._validate_X_predict(X)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sklearn\ensemble\_forest.py", line 637, in _validate_X_predict
+    X = validate_data(
+        ^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sklearn\utils\validation.py", line 2975, in validate_data
+    _check_n_features(_estimator, X, reset=reset)
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\sklearn\utils\validation.py", line 2839, in _check_n_features
+    raise ValueError(
+ValueError: X has 15 features, but RandomForestRegressor is expecting 23 features as input.
+2025-12-09 01:06:57,017 - ERROR - error_response: Prediction failed on server | suggestion: Model could not process the provided features.
+2025-12-09 01:12:04,349 - ERROR - Unable to load disease model
+Traceback (most recent call last):
+  File "D:\Android Studio\Agri_GuideAI\Backend\ai_endpoints.py", line 119, in <module>
+    disease_model = tf.keras.models.load_model(DISEASE_MODEL_PATH, compile=False)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 137, in load_model_from_hdf5
+    model = saving_utils.model_from_config(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\saving_utils.py", line 83, in model_from_config
+    return serialization.deserialize_keras_object(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\serialization.py", line 488, in deserialize_keras_object
+    deserialized_obj = cls.from_config(
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\models\model.py", line 660, in from_config
+    return functional_from_config(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\models\functional.py", line 558, in functional_from_config
+    process_layer(layer_data)
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\models\functional.py", line 521, in process_layer
+    layer = saving_utils.model_from_config(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\saving_utils.py", line 83, in model_from_config
+    return serialization.deserialize_keras_object(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\serialization.py", line 472, in deserialize_keras_object
+    (cls, cls_config) = class_and_config_for_serialized_keras_object(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\serialization.py", line 353, in class_and_config_for_serialized_keras_object
+    raise ValueError(
+ValueError: Unknown layer: 'TrueDivide'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.
+2025-12-09 01:12:04,362 - INFO - [2025-12-08T19:12:04.362309] Received request at /api/predict_crop from 127.0.0.1
+2025-12-09 01:12:04,362 - INFO - [2025-12-08T19:12:04.362309] /api/predict_crop incoming: {'aez_zone': 'AEZ-11', 'crop': 'Rice', 'humidity': 68.0, 'irrigation_type': 'Surface', 'rainfall_mm': 120.0, 'region': 'Dhaka', 'season': 'Kharif', 'soil_data': {'K': 155, 'N': 70, 'P': 28, 'moisture': 42.0, 'organic_matter': 2.3, 'pH': 6.4}, 'soil_texture': 'Loam', 'temperature_c': 28.5}
+2025-12-09 01:12:04,362 - ERROR - error_response: Server feature map missing ordered_columns. | suggestion: Regenerate preprocessing artifacts.
+2025-12-09 01:13:19,929 - ERROR - Unable to load disease model
+Traceback (most recent call last):
+  File "D:\Android Studio\Agri_GuideAI\Backend\ai_endpoints.py", line 136, in <module>
+    disease_model = tf.keras.models.load_model(DISEASE_MODEL_PATH, compile=False)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\saving\saving_api.py", line 196, in load_model
+    return legacy_h5_format.load_model_from_hdf5(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 137, in load_model_from_hdf5
+    model = saving_utils.model_from_config(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\saving_utils.py", line 83, in model_from_config
+    return serialization.deserialize_keras_object(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\serialization.py", line 488, in deserialize_keras_object
+    deserialized_obj = cls.from_config(
+                       ^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\models\model.py", line 660, in from_config
+    return functional_from_config(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\models\functional.py", line 558, in functional_from_config
+    process_layer(layer_data)
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\models\functional.py", line 521, in process_layer
+    layer = saving_utils.model_from_config(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\saving_utils.py", line 83, in model_from_config
+    return serialization.deserialize_keras_object(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\serialization.py", line 472, in deserialize_keras_object
+    (cls, cls_config) = class_and_config_for_serialized_keras_object(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GIGABYTE\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\legacy\saving\serialization.py", line 353, in class_and_config_for_serialized_keras_object
+    raise ValueError(
+ValueError: Unknown layer: 'TrueDivide'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.
+2025-12-09 01:13:19,956 - INFO - [2025-12-08T19:13:19.956070] Received request at /api/predict_crop from 127.0.0.1
+2025-12-09 01:13:19,956 - INFO - [2025-12-08T19:13:19.956070] /api/predict_crop incoming: {'aez_zone': 'AEZ-11', 'crop': 'Rice', 'humidity': 68.0, 'irrigation_type': 'Surface', 'rainfall_mm': 120.0, 'region': 'Dhaka', 'season': 'Kharif', 'soil_data': {'K': 155, 'N': 70, 'P': 28, 'moisture': 42.0, 'organic_matter': 2.3, 'pH': 6.4}, 'soil_texture': 'Loam', 'temperature_c': 28.5}
+2025-12-09 01:13:19,964 - INFO - [2025-12-08T19:13:19.956070] /api/predict_crop features=[23.999833769815492, 90.9996894278237, 6.4, 42.0, 3.002673004769259, 70.0, 28.0, 155.0, 2.3, 1, 31.50882698870216, 120.0, 68.0, 9.5439, 0, 24.7592, 5501.321, 79.96109112046484, 3.0049, 0, 0, 0, 0] -> recommended=79.9527906106197 scsi=80
+2025-12-09 01:13:19,964 - INFO - [2025-12-08T19:13:19.956070] /api/predict_crop processed in 0.009s
+2025-12-09 23:43:36,605 - ERROR - [test-fallback] evaluate_disease_bytes falling back to logic: No disease model available for inference.
+Traceback (most recent call last):
+  File "D:\Android Studio\Agri_GuideAI\Backend\ai_endpoints.py", line 1514, in evaluate_disease_bytes
+    preds, source = run_disease_inference(image_bytes)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Android Studio\Agri_GuideAI\Backend\ai_endpoints.py", line 1508, in run_disease_inference
+    raise RuntimeError("No disease model available for inference.")
+RuntimeError: No disease model available for inference.
+2025-12-09 23:43:36,622 - INFO - [test-fallback] logic disease fallback reasoning: Color ratios g=1.00 y=0.00 b=0.00 d=0.00 spots=0 area=0.00
+2025-12-09 23:43:51,310 - ERROR - [test-fallback] evaluate_disease_bytes falling back to logic: No disease model available for inference.
+Traceback (most recent call last):
+  File "D:\Android Studio\Agri_GuideAI\Backend\ai_endpoints.py", line 1514, in evaluate_disease_bytes
+    preds, source = run_disease_inference(image_bytes)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Android Studio\Agri_GuideAI\Backend\ai_endpoints.py", line 1508, in run_disease_inference
+    raise RuntimeError("No disease model available for inference.")
+RuntimeError: No disease model available for inference.
+2025-12-09 23:43:51,325 - INFO - [test-fallback] logic disease fallback reasoning: Color ratios g=1.00 y=0.00 b=0.00 d=0.00 spots=0 area=0.00

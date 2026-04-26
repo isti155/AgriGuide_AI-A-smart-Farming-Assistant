@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- soil/compost -->
+    <path android:fillColor="#795548" android:pathData="M3,17h18v4H3z" />
+    <path android:fillColor="#5D4037" android:pathData="M4,13c3,-3 8,-3 8,0 0,-3 5,-3 8,0v4H4z" />
+</vector>

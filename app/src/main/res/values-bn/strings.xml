@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values-bn/strings.xml -->
+<resources>
+    <string name="app_name">এগ্রিগাইড এআই</string>
+    <string name="login_title">আবার স্বাগতম!</string>
+    <string name="login_subtitle">চালিয়ে যেতে লগইন করুন</string>
+    <string name="email_hint">ইমেল ঠিকানা</string>
+    <string name="password_hint">পাসওয়ার্ড</string>
+    <string name="login_button">লগইন</string>
+    <string name="forgot_password">পাসওয়ার্ড ভুলে গেছেন?</string>
+    <string name="no_account_prompt">কোনো একাউন্ট নেই?</string>
+    <string name="register_now">নিবন্ধন করুন</string>
+    <string name="register_title">একটি অ্যাকাউন্ট তৈরি করুন</string>
+    <string name="register_subtitle">এগ্রিগাইড এআই দিয়ে শুরু করুন</string>
+    <string name="full_name_hint">পুরো নাম</string>
+    <string name="confirm_password_hint">পাসওয়ার্ড নিশ্চিত করুন</string>
+    <string name="register_button">নিবন্ধন</string>
+    <string name="already_have_account">ইতিমধ্যে একটি অ্যাকাউন্ট আছে?</string>
+    <string name="login_now">এখন লগইন করুন</string>
+    <!-- ... আপনার বিদ্যমান স্ট্রিং ... -->
+
+    <!-- Dashboard Screen -->
+    <!-- In res/values-bn/strings.xml -->
+    <!-- ... আপনার বিদ্যমান স্ট্রিং ... -->
+    <string name="greeting_morning">শুভ সকাল, কৃষক!</string>
+    <string name="greeting_afternoon">শুভ অপরাহ্ন, কৃষক!</string>
+    <string name="greeting_evening">শুভ সন্ধ্যা, কৃষক!</string>
+
+
+
+
+    <string name="good_afternoon_farmer">শুভ অপরাহ্ন, কৃষক!</string>
+    <string name="farm_today_subtitle">আজ আপনার খামারে যা ঘটছে।</string>
+    <string name="soil_test_title">মাটি পরীক্ষা</string>
+    <string name="soil_test_desc">আপনার মাটির স্বাস্থ্য এবং পুষ্টির স্তর বিশ্লেষণ করুন।</string>
+    <string name="crop_scan_title">ফসল স্ক্যান</string>
+    <string name="crop_scan_desc">উদ্ভিদের রোগ এবং ঘাটতি সনাক্ত করুন।</string>
+    <string name="irrigation_planner_title">সেচ পরিকল্পনাকারী</string>
+    <string name="irrigation_planner_desc">সুনির্দিষ্ট সেচের সময়সূচী তৈরি করুন।</string>
+    <string name="cultivation_planner_title">চাষ পরিকল্পনাকারী</string>
+    <string name="cultivation_planner_desc">আপনার রোপণ এবং ফসল কাটার পরিকল্পনা করুন।</string>
+    <string name="weather_forecast_title">আবহাওয়ার পূর্বাভাস</string>
+    <string name="weather_forecast_desc">রিয়েল-টাইম আবহাওয়ার সাথে আপডেট থাকুন।</string>
+    <string name="ai_insights_title">এআই ইনসাইটস</string>
+    <string name="ai_insights_desc">স্মার্ট সুপারিশ পান।</string>
+
+    <!-- Crop Scan Screen -->
+    <string name="crop_scan_title_bar">ফসল স্ক্যান</string>
+    <string name="center_your_crop">আপনার ফসল ফ্রেমে কেন্দ্রীভূত করুন</string>
+    <string name="scan_instructions">সেরা ফলাফলের জন্য আপনার ডিভাইস স্থির রাখুন। পর্যাপ্ত আলো নিশ্চিত করুন।</string>
+    <string name="scan_crop_button">ফসল স্ক্যান করুন</string>
+    <string name="upload_from_gallery">গ্যালারি থেকে আপলোড করুন</string>
+    <!-- মাটি পরীক্ষা স্ক্রিন -->
+    <string name="soil_test_title_bar">মাটি পরীক্ষা ও ফসল পরামর্শ</string>
+    <string name="understand_your_soil">আপনার মাটি বুঝুন</string>
+    <string name="soil_card_subtitle">সেরা ফসলের জন্য আপনার ডেটা ইনপুট করুন এবং বিশেষজ্ঞ তথ্য পান।</string>
+    <string name="soil_parameters">মাটির প্যারামিটার</string>
+    <string name="ph_level">পিএইচ লেভেল</string>
+    <string name="nitrogen">নাইট্রোজেন (N) (ppm)</string>
+    <string name="phosphorus">ফসফরাস (P) (ppm)</string>
+    <string name="potassium">পটাশিয়াম (K) (ppm)</string>
+    <string name="organic_matter">জৈব পদার্থ (%)</string>
+    <string name="current_soil_health">বর্তমান মাটির স্বাস্থ্য স্কোর</string>
+    <string name="overall_health">সামগ্রিক স্বাস্থ্য</string>
+    <string name="ph_balance">পিএইচ ভারসাম্য</string>
+    <string name="nutrient_levels">পুষ্টির স্তর</string>
+    <string name="suggested_crops">প্রস্তাবিত ফসল</string>
+    <string name="suitability">উপযুক্ততা</string>
+    <string name="more_details">আরো বিস্তারিত</string>
+    <string name="irrigation_frequency">সেচের ফ্রিকোয়েন্সি</string>
+    <string name="disease_prediction">রোগের পূর্বাভাস</string>
+    <string name="get_crop_suggestion">ফসলের সুপারিশ পান</string>
+    <string name="view_history">ইতিহাস দেখুন</string>
+
+
+    <!-- চাষ পরিকল্পনাকারী স্ক্রিন -->
+    <string name="cultivation_planner_title_bar">চাষ পরিকল্পনাকারী</string>
+    <string name="cultivation_planner_subtitle">স্মার্ট চাষ, উন্নত ফলন</string>
+    <string name="soil_data">মাটির তথ্য</string>
+    <string name="select_soil_type">মাটির ধরন নির্বাচন করুন</string>
+    <string name="current_season">বর্তমান ঋতু</string>
+    <string name="select_season">ঋতু নির্বাচন করুন</string>
+    <string name="crop_type_selection">ফসলের ধরন নির্বাচন</string>
+    <string name="select_crop">ফসল নির্বাচন করুন</string>
+    <string name="cultivation_roadmap">চাষের রোডম্যাপ</string>
+    <string name="ai_powered_insights">এআই-চালিত তথ্য</string>
+    <string name="save_plan">পরিকল্পনা সংরক্ষণ করুন</string>
+    <string name="generate_recommendations">সুপারিশ তৈরি করুন</string>
+    <string name="go_back_to_dashboard">ড্যাশবোর্ডে ফিরে যান</string>
+
+
+
+
+    <!-- Bottom Navigation Bar -->
+    <string name="nav_dashboard">ড্যাশবোর্ড</string>
+    <string name="nav_planning">পরিকল্পনা</string>
+    <string name="nav_scan">স্ক্যান</string>
+    <string name="nav_insights">ইনসাইটস</string>
+    <string name="nav_settings">সেটিংস</string>
+
+
+
+
+</resources>
